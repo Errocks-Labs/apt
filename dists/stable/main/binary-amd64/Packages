@@ -118,3 +118,27 @@ Description: Self-hosted backup manager for MariaDB and files
  Includes a web dashboard, cron scheduling, service monitoring,
  and Docker container health checks.
 
+Package: backupstriker
+Architecture: amd64
+Version: 1.0.33
+Priority: optional
+Section: web
+Maintainer: Your Name <your@email.com>
+Installed-Size: 2328
+Depends: curl, tar, gzip, ca-certificates
+Suggests: docker.io
+Filename: pool/main/backupstriker_1.0.33_amd64.deb
+Size: 1386654
+MD5sum: 4414702a1e86cca4cda256d2b01ae095
+SHA1: fa923b0be31d5826414a5627e3aef3fcf8d37d91
+SHA256: dba7d9e5b5299464b078c556d80a12de48967a02eb84230259ce8f4db64dbcc8
+SHA512: 6afb2d2ff71e4e03b2f7408603937544e7ba644329351c66ab16083af9cc197675d2e00d515d5ce992adb0b322c840165b9833e8c65c16f3cdedcb3760ba2c07
+Homepage: https://github.com/mitinsharma/backupstriker
+Description: Self-hosted backup manager for MariaDB and files
+ BackupStriker manages scheduled backups of MariaDB databases
+ and files, uploads to Cloudflare R2, and sends webhook
+ notifications on success or failure.
+ .
+ Includes a web dashboard, cron scheduling, service monitoring,
+ and Docker container health checks.
+
